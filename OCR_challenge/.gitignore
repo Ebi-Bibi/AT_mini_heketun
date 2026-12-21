@@ -1,0 +1,13 @@
+chrome-profile/
+invoices/
+downloads/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.env
+.DS_Store
+Thumbs.db
+submission.csv
+audit_log.csv

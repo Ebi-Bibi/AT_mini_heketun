@@ -1,0 +1,8 @@
+opencv-python
+numpy
+pandas
+pytesseract
+selenium
+pypdf
+pypdfium2
+pillow
