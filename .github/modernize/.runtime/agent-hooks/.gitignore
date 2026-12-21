@@ -1,0 +1,6 @@
+chrome-profile/
+downloads/
+audit_log.csv
+__pycache__/
+*.pyc
+.env
